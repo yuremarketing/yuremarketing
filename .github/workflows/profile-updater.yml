@@ -35,13 +35,13 @@ jobs:
 
       - name: Publish SVGs to orphan branch output
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf /tmp/output-branch
           mkdir -p /tmp/output-branch
           cp dist/*.svg /tmp/output-branch/
           cd /tmp/output-branch
           git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -m "chore(profile): update generated SVGs"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output:output
