@@ -1,0 +1,10 @@
+{
+  "name": "yuremarketing-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test scripts/generate-profile-svgs.test.mjs",
+    "generate": "node scripts/generate-profile-svgs.mjs"
+  }
+}

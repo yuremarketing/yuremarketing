@@ -1,0 +1,47 @@
+name: Update Profile SVGs
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Generate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: yuremarketing
+          OUTPUT_DIR: ./dist
+        run: npm run generate
+
+      - name: Publish SVGs to orphan branch output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf /tmp/output-branch
+          mkdir -p /tmp/output-branch
+          cp dist/*.svg /tmp/output-branch/
+          cd /tmp/output-branch
+          git init -b output
+          git add .
+          git commit -m "chore(profile): update generated SVGs"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output:output
