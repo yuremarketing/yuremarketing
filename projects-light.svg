@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="252" viewBox="0 0 820 252" role="img" aria-label="Projetos em destaque">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect width="820" height="252" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="24" y="32" fill="#1F2328" font-size="13" font-weight="700">03. projetos_em_destaque()</text>
+  <text x="796" y="32" text-anchor="end" fill="#656D76" font-size="11">github.com/yuremarketing</text>
+  <g transform="translate(24, 52)">
+    <rect width="378" height="82" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="16" y="26" fill="#0969DA" font-size="13.5" font-weight="700">AgLoop</text>
+    <text x="362" y="26" text-anchor="end" fill="#656D76" font-size="11.5">★ 1</text>
+    <text x="16" y="48" fill="#656D76" font-size="11">Projeto de engenharia de software &amp; IA.</text>
+    <circle cx="21" cy="66" r="4.5" fill="#3572A5"/>
+    <text x="32" y="70" fill="#1F2328" font-size="11">Python</text>
+  </g>
+  <g transform="translate(418, 52)">
+    <rect width="378" height="82" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="16" y="26" fill="#0969DA" font-size="13.5" font-weight="700">aplicativo-coxinha</text>
+    <text x="362" y="26" text-anchor="end" fill="#656D76" font-size="11.5">★ 0</text>
+    <text x="16" y="48" fill="#656D76" font-size="11">Projeto de engenharia de software &amp; IA.</text>
+    <circle cx="21" cy="66" r="4.5" fill="#0969DA"/>
+    <text x="32" y="70" fill="#1F2328" font-size="11">Java</text>
+  </g>
+  <g transform="translate(24, 148)">
+    <rect width="378" height="82" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="16" y="26" fill="#0969DA" font-size="13.5" font-weight="700">yuremarketing.github.io</text>
+    <text x="362" y="26" text-anchor="end" fill="#656D76" font-size="11.5">★ 0</text>
+    <text x="16" y="48" fill="#656D76" font-size="11">Meu portfólio pessoal online</text>
+    <circle cx="21" cy="66" r="4.5" fill="#F1E05A"/>
+    <text x="32" y="70" fill="#1F2328" font-size="11">JavaScript</text>
+  </g>
+  <g transform="translate(418, 148)">
+    <rect width="378" height="82" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="16" y="26" fill="#0969DA" font-size="13.5" font-weight="700">JuanNutri7IA</text>
+    <text x="362" y="26" text-anchor="end" fill="#656D76" font-size="11.5">★ 0</text>
+    <text x="16" y="48" fill="#656D76" font-size="11">Projeto de engenharia de software &amp; IA.</text>
+    <circle cx="21" cy="66" r="4.5" fill="#E34C26"/>
+    <text x="32" y="70" fill="#1F2328" font-size="11">HTML</text>
+  </g>
+</svg>
